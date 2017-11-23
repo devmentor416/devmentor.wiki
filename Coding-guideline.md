@@ -117,14 +117,13 @@ let msg: string = "It is 'important' to use quotes correctly";
 
 ## Commas
 
-For multiple lines, comma **must** trail.
+No trailing commas.
 
 ```js
 const DAYS: string[] = [
   "Monday",
   "Tuesday",
-  "Wednesday",
-  ...
+  "Wednesday"
 ];
 ```
 
